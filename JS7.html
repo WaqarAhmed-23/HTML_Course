@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JS For Loop</title>
+</head>
+
+<body>
+    <h1 align="center"><u>For Loop</u></h1>
+
+    <p id="demo"></p>
+    <script>
+        const cars = ["HTML", "CSS", "JAVASCRIPT", "PHP", "PHYTHON", "DJANGO"];
+        let text = "";
+        for (let i = 0; i < cars.length; i++) {
+            text += cars[i] + "<br>";
+        }
+        document.getElementById("demo").innerHTML = text;
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get_Selected_Data</title>
+</head>
+<body>
+    <select name="Select_State" id="State" onchange="getOption();">
+    <option value="select" name="Select_State" selected>Select State</option>
+    <option value="Maharashtra" name="Maharashtra">MH</option>
+    <option value="Madhya pardesh" name="Madhya pardesh">MP</option>
+    <option value="Hemachal pardesh" name="Hemachal pardesh">HP</option>
+</select>
+
+<br>
+
+
+<script>
+    function getOption(){
+        //Step_1: Here we first select the select element
+        var selectElement = document.querySelector('#State');
+        var output = selectElement.value;
+        document.write("Hey you choose: "+ selectElement.value);
+    }
+   
+</script>
+</body>
+</html>

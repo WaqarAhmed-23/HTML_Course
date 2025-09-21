@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <section>
+        <div>
+            <h3 align="center"><u>JS Array</u></h3>
+            <p>Arrays use numbers to access its elements</p>
+            <p id="demo">
+                <script>
+                    var person = ["Waqar Ahmed", "Ansari", 18];
+                    document.getElementById("demo").innerHTML = person[0];
+                </script>
+            </p>
+        </div>
+        <hr>
+        <div>
+            <h3 align="center"><u>JS Objects</u></h3>
+            <p>JavaScript uses names to acces objcets properties</p>
+            <P id="demo1"></P>
+            <script>
+                var person = { firstName: "Waqar Ahmed", LastName: "Ansari", age: 18 };
+                document.getElementById("demo1").innerHTML = person["firstName"];
+            </script>
+        </div>
+        <hr>
+        <div>
+            <h3 align="center"><u>JS array</u></h3>
+            <p id="demo2"></p>
+            <script>
+                var fruits, text, flen, i;
+                fruits = ["Apple", "Mango", "Bannana"];
+                flen = fruits.length;
+                text = "<ul>";
+                for (i = 0; i < flen; i++) {
+                    text += "<li>" + friuts[i] + "</li>";
+
+                }
+                text += "</ul";
+                document.getElementById("demo2").innerHTML = text;
+
+            </script>
+        </div>
+        <hr>
+        <!--Javascript objcets-->
+
+        <div>
+            <p>creating javascript variable</p>
+            <p id="demo3"></p>
+            <script>
+                var car = "Fiat";
+                document.getElementById("demo3").innerHTML = car;
+            </script>
+        </div>
+        <!--Javascript DATE objcets-->
+        <div>
+            <p id="demo4"></p>
+            <script>
+                document.getElementById("demo4").innerHTML = Date();
+            </script>
+        </div>
+
+        <!--Maths objcets-->
+        <div>
+            <h3 align="center"><u>JS Math.PI</u></h3>
+
+            <p id="demo5"></p>
+            <script>
+                document.getElementById("demo5").innerHTML = Math.PI;
+            </script>
+        </div>
+        <hr>
+
+
+        <!--String objects-->
+        <div>
+            <p id="demo7"></p>
+            <script>
+                var x = 'It\'s alright';
+                var y = "the \"electricity\" did not come froem the continous improvement of candle.";
+                document.getElementById("demo7").innerHTML = x + "<br>" + y;
+            </script>
+        </div>
+        <hr>
+
+
+        <!--regular expressions-->
+        <div>
+            <p id="demo8"></p>
+            <script>
+                var str = "Learning OOP!";
+                var y = str.search(/OOP/i);
+                document.getElementById("demo8").innerHTM = y;
+            </script>
+        </div>
+        <hr>
+    </section>
+</body>
+
+</html>

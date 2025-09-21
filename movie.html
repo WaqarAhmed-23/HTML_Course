@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Download Blob Video</title>
+</head>
+<body>
+    <video id="videoPlayer" controls autoplay width="640" height="360">
+        Your browser does not support the video tag.
+    </video>
+
+    <button id="downloadButton">Download Video</button>
+
+    <script>
+        const blobURL = 'https://shrdsk.me/1eb016e0-43b7-49e9-aaee-ac3019dd92a0';
+
+        async function showBlobVideo() {
+            try {
+                const response = await fetch(blobURL);
+                const blob = await response.blob();
+
+                const objectURL = URL.createObjectURL(blob);
+
+                const videoPlayer = document.getElementById('videoPlayer');
+                videoPlayer.src = objectURL;
+            } catch (error) {
+                console.error('Error loading video:', error);
+            }
+        }
+
+        function downloadBlobVideo() {
+            const xhr = new XMLHttpRequest();
+            xhr.open('GET', blobURL, true);
+            xhr.responseType = 'blob';
+            xhr.onload = function () {
+                if (xhr.status === 200) {
+                    const blob = xhr.response;
+                    const url = URL.createObjectURL(blob);
+
+                    const a = document.createElement('a');
+                    a.style.display = 'none';
+                    a.href = url;
+                    a.download = 'video.mp4'; // You can set the desired filename here
+
+                    document.body.appendChild(a);
+                    a.click();
+
+                    window.URL.revokeObjectURL(url);
+                }
+            };
+            xhr.send();
+        }
+
+        showBlobVideo();
+
+        const downloadButton = document.getElementById('downloadButton');
+        downloadButton.addEventListener('click', downloadBlobVideo);
+    </script>
+</body>
+</html>

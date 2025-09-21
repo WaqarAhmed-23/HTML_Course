@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .test{
+            height: 6rem;
+            width: 6rem;
+            position: absolute;
+            left:0;
+            /* opacity: 0; */
+        }
+        label{
+            z-index: 1;
+            background-color: white;
+            color: black;
+        }
+        button{
+            position: absolute;
+            top:20rem;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div>
+    <label for="test"></label>
+    <input type="checkbox" name="test" id="test" class="test" onchange="test()" checked>
+    <button onclick="an()">clk me</button>
+    </div>
+    <script>
+    const an = ()=>  console.log($("input[type='checkbox']").val());
+    function test(){ 
+        // let a = $('.test').val();
+         let a= $("input[type='checkbox']").val();
+        console.log (a);   
+    }
+    </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
+</html>

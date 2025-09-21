@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+        }
+        body{
+            background-color: #f5f5f5;
+            padding: 2rem;
+        }
+        /* .wrapper{
+            background-color: ;
+        } */
+        .content{
+            text-align: center;
+            font-size: 1.3rem;
+            padding: 1rem;
+            margin: 0.5rem;
+            box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+        }
+        .content:nth-child(even){
+            background-color: white;
+        }
+        .content:nth-child(odd){
+            background-color: #dadada;
+
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <div class="wrapper">
+        <div class="content">
+            <p> C#: Calculate Area of Square</p>
+        </div>
+        <div class="content">
+            <p> C#: Swap Number With Second Variable</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Swap Number Without Third Variable</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Sum Of All Numbers</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Check Character Is Alphabet or Not</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Check if a Number Is Even or Odd</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Check Number Is Positive or Negative</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Check Whether an Alphabet Is Vowel or Consonant</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Find the Largest Number among the Four Numbers</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Check whether a Year is Leap Year or Not</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Display the Fibonacci Series </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Find the Highest Common Factor (HCF) or Greatest Common Factor (GCD) </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Find the Factorial of a Number </p>
+        </div>
+        <div class="content">
+            <p> C#: Find the Lowest Common Multiple Factor (LCM) </p>
+        </div>
+        <div class="content">
+            <p> C#: Check whether a Number is Palindrome Or Not</p>
+        </div>
+        <div class="content">
+            <p> C#: To Check Number Is Armstrong Or Not</p>
+        </div>
+        <div class="content">
+            <p> C#: To Check Number Is Prime Or Not</p>
+        </div>
+        <div class="content">
+            <p> C#: Count the Vowel and Consonants in A Sentence</p>
+        </div>
+        <div class="content">
+            <p> C#: To Make A Calculator For Addition Subtraction Multiplication and Division Of Two Numbers</p>
+        </div>
+        <div class="content">
+            <p> C#: To Print a table of a number using Loops</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Right Triangle Star Pattern</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Left Triangle Star Pattern </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Pyramid Star Pattern </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Diamond Star Pattern </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Right Triangle Number Pattern </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Right Triangle Repeat Number Pattern </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Pyramid Number Pattern (Asc)</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Pyramid Number Pattern (Desc)</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Pyramid Repeat Number Pattern </p>
+
+        </div>
+        <div class="content">
+            <p> C#:Inverted Right Triangle Number Pattern (Asc)</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Inverted Right Triangle Number Pattern (Desc)</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Right Triangle Number Pattern (Asc)</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Right Triangle Number Pattern (Desc)</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Diamond Number Pattern </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Right Triangle Alphabetic Pattern </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Right Triangle Repeat Alphabet Pattern </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Pyramid Alphabet Pattern (Asc) </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Pyramid Alphabet Pattern (Desc)</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Pyramid Repeat Alphabet Pattern </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Inverted Right Triangle Alphabet Pattern </p>
+        </div>
+        <div class="content">
+            <p> C#: Diamond Alphabet Pattern </p>
+        </div>
+        <div class="content">
+            <p> C#: Calculate Standard deviation </p>
+        </div>
+        <div class="content">
+            <p> C#: Calculate the Average of Array Element </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Find The Largest Element of an Array </p>
+        </div>
+        <div class="content">
+            <p> C#: Concatenate Two Arrays</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Check if an Array contains a Given Values </p>
+        </div>
+        <div class="content">
+            <p> C#: Check if a String is Numeric</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Compare Two Strings</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Iterate through each Character of the String</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Check if a String is a palindrome or not</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Capitalize the first character of each Word in a String</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Rotate a Matrix by 90 degrees</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Create A Student Class for Listing, Adding and Removing a Student</p>
+        </div>
+        <div class="content">
+            <p> C#: Create an Exception Class to Display a Custom Error Message Based On The Exception Type</p>
+        </div>
+        <div class="content">
+            <p> C#: Create Classes for Building Different Types Of Vehicles like Bikes, Scooters, Cars In A Factory</p>
+        </div>
+        <div class="content">
+            <p> C#: Create Classes for Employee</p>
+        </div>
+        <div class="content">
+            <p> C#: Create Classes For Handling Different Bank Accounts (Saving and Current) Submit, Withdrawal</p>
+        </div>
+        <div class="content">
+            <p> C#: Find the Factorial Of A Number Using Recursion</p>
+
+        </div>
+        <div class="content">
+            <p> C#: Convert Binary Numbers To Decimals </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Display Armstrong Numbers Between Intervals </p>
+        </div>
+        <div class="content">
+            <p> C#: Display Prime Numbers Between Intervals </p>
+
+        </div>
+        <div class="content">
+            <p> C#: Reverse A Sentence Using Recursion </p>
+        </div>
+
+    </div> -->
+    <div class="wrapper">
+        <div class="content">
+        </div>
+    </div>
+    <script>
+let data = [
+  ' Calculate Area of Square ',
+  ' Swap Number With Second Variable ',
+  ' Swap Number Without Third Variable ',
+  ' Sum Of All Numbers ',
+  ' Check Character Is Alphabet or Not ',
+  ' Check if a Number Is Even or Odd ',
+  ' Check Number Is Positive or Negative ',
+  ' Check Whether an Alphabet Is Vowel or Consonant ',
+  ' Find the Largest Number among the Four Numbers ',
+  ' Check whether a Year is Leap Year or Not ',
+  ' Display the Fibonacci Series ',
+  ' Find the Highest Common Factor (HCF) or Greatest Common Factor (GCD) ',
+  ' Find the Factorial of a Number ',
+  ' Find the Lowest Common Multiple Factor (LCM) ',
+  ' Check whether a Number is Palindrome Or Not ',
+  ' To Check Number Is Armstrong Or Not ',
+  ' To Check Number Is Prime Or Not ',
+  ' Count the Vowel and Consonants in A Sentence ',
+  ' To Make A Calculator For Addition Subtraction Multiplication and Division Of Two Numbers ',
+  ' To Print a table of a number using Loops ',
+  ' Right Triangle Star Pattern ',
+  ' Left Triangle Star Pattern ',
+  ' Pyramid Star Pattern ',
+  ' Diamond Star Pattern ',
+  ' Right Triangle Number Pattern ',
+  ' Right Triangle Repeat Number Pattern ',
+  ' Pyramid Number Pattern (Asc) ',
+  ' Pyramid Number Pattern (Desc) ',
+  ' Pyramid Repeat Number Pattern ',
+  'Inverted Right Triangle Number Pattern (Asc) ',
+  ' Inverted Right Triangle Number Pattern (Desc) ',
+  ' Right Triangle Number Pattern (Asc) ',
+  ' Right Triangle Number Pattern (Desc) ',
+  ' Diamond Number Pattern ',
+  ' Right Triangle Alphabetic Pattern ',
+  ' Right Triangle Repeat Alphabet Pattern ',
+  ' Pyramid Alphabet Pattern (Asc) ',
+  ' Pyramid Alphabet Pattern (Desc) ',
+  ' Pyramid Repeat Alphabet Pattern ',
+  ' Inverted Right Triangle Alphabet Pattern ',
+  ' Diamond Alphabet Pattern ',
+  ' Calculate Standard deviation ',
+  ' Calculate the Average of Array Element ',
+  ' Find The Largest Element of an Array ',
+  ' Concatenate Two Arrays ',
+  ' Check if an Array contains a Given Values ',
+  ' Check if a String is Numeric ',
+  ' Compare Two Strings ',
+  ' Iterate through each Character of the String ',
+  ' Check if a String is a palindrome or not ',
+  ' Capitalize the first character of each Word in a String ',
+  ' Rotate a Matrix by 90 degrees ',
+  ' Create A Student Class for Listing, Adding and Removing a Student ',
+  ' Create an Exception Class to Display a Custom Error Message Based On The Exception Type ',
+  ' Create Classes for Building Different Types Of Vehicles like Bikes, Scooters, Cars In A Factory ',
+  ' Create Classes for Employee ',
+  ' Create Classes For Handling Different Bank Accounts (Saving and Current) Submit, Withdrawal ',
+  ' Find the Factorial Of A Number Using Recursion ',
+  ' Convert Binary Numbers To Decimals ',
+  ' Display Armstrong Numbers Between Intervals ',
+  ' Display Prime Numbers Between Intervals ',
+  ' Reverse A Sentence Using Recursion'
+]
+for(let i = 0; i < data.length; i++){
+    let getElement = document.getElementsByClassName("content")[0];
+    let element = document.createElement("p");
+    getElement.appendChild(element);
+    element.innerText = data[i];
+}
+    </script>
+</body>
+
+</html>

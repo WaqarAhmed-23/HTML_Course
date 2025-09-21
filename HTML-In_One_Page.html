@@ -1,0 +1,290 @@
+<!-- ********HTML In One File******** /-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- This is SEO Meta tags -->
+    <meta name="description" content="This is description">
+    <meta name="keywords" content="HTML, CSS, JS">
+    <meta name="robots" content="INDESX, FOLLOW">
+    <title>This is title</title>
+
+    <!-- This is how we can include a external CSS in this HTML page -->
+    <link rel="stylesheet" href="chp1.css">
+
+    <!-- This is how we can include a external JS in this HTML page -->
+    <script src="chp1.js"></script>
+
+</head>
+
+<body>
+    <!-- Types of headings in HTML -->
+    Types of headings in HTML:
+    <h1>This is h1 heading!</h1>
+    <h2>This is h2 heading!</h2>
+    <h3>This is h3 heading!</h3>
+    <h4>This is h4 heading!</h4>
+    <h5>This is h5 heading!</h5>
+    <hr> <!-- This Hr tag is use for saperation this will print a single line  -->
+
+    <!-- Paragraph & types of fonts tags in HTML -->
+    <h3>Paragraphs & font tags:</h3>
+    <p>This is paragraph number: Here we have some tags of html.<br>
+        --><b>This is bold tag</b><br>
+        <strong>This is strong tag</strong><br>
+        <i>This is italic tag</i><br>
+        <strike>This is strike tag 2000</strike><br>
+        <em>This is emphasis tag</em><br>
+        <u>This is underline tag</u><br>
+    </p>
+    <hr>
+    <h3>Paragraphs:</h3>
+    <p>This is paragraph number:1</p>
+    <p>This is paragraph number:2</p>
+    <p>This is paragraph number:3</p>
+    <p>This is paragraph number:4</p>
+    <p>This is paragraph number:5</p>
+    <hr>
+
+    <!-- Anchor tag in HTML -->
+    <h3>Anchor & images:</h3>
+    <a href="https://google.com"><b>Click here & open Google</b></a>
+    <!-- image tag in HTML -->
+    <!-- Note: If you have an image in your drive you have to specify the directory like that: C:/html/img_1.jpg -->
+    <!-- There are wew have some attributes like: Height & width etc.. -->
+    <br>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpngGRjYX1ca7qAADU3K6eGLj7ShQE3L2otdzfryl_Y9Ht2QRoQKYQbsXd36XIxMbYOw0&usqp=CAU"
+        alt="This will throws an error if image does not load!" height="100px" width="100px"><br>
+
+    <p>This hyper link is for unsplash random images:</p>
+    <a href="https://unsplash.com/@oskaryil?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Oskar
+        Yildiz</a> on <a
+        href="https://unsplash.com/s/photos/source?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+    <hr>
+    <!-- Lists & tables in HTML -->
+    <h3>Lists & tables:</h3>
+    <!-- Lists: There are two types of lists
+    1st# Order list
+    2nd# Unorder list  -->
+    <p>Order list:</p> <!-- It has one attribute which is " type="a, 1, disc, square, cricle etc.. -->
+    <p>Unorder list:</p>
+    <ul>
+        <li>Waqar</li>
+        <li>Ahmed</li>
+        <li>Ansari</li>
+        <li>Power</li>
+        <li>Beast</li>
+    </ul>
+
+    <ol>
+        <li>Waqar</li>
+        <li>Ahmed</li>
+        <li>Ansari</li>
+        <li>
+            <ul>
+                <p>This is unorder list :)</p>
+                <li>This is nested list numer:1</li>
+                <li>This is nested list numer:2</li>
+                <li>This is nested list numer:3</li>
+            </ul>
+        </li>
+        <li>Power</li>
+        <li>Beast</li>
+    </ol>
+    <hr>
+    <!-- Tables in HTML -->
+    <h3>Tables in HTML:</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Name:</th>
+                <th>Mobile_num:</th>
+                <th>Salary:</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Waqar</td>
+                <td>8268591574</td>
+                <td>40,000</td>
+            </tr>
+            <tr>
+                <td>Ahmed</td>
+                <td>8268591574</td>
+                <td>60,000</td>
+            </tr>
+            <tr>
+                <td>Power_beast</td>
+                <td>8268591574</td>
+                <td>80,000</td>
+            </tr>
+        </tbody>
+    </table>
+    <hr>
+    <!-- Forms & input tags in HTML: -->
+    <h3>Forms & input tags in HTML:</h3>
+    <p>Form inputs:</p>
+    <form action="backend.php">
+        <!-- Types of input tags -->
+        <label for="Name">Text:</label>
+        <div>
+            <input type="text" name="Name">
+        </div>
+
+        <div>
+            Button: <input type="button">
+        </div>
+
+        <div>
+            Color: <input type="color">
+        </div>
+
+        <div>
+            Checkbox: <input type="checkbox">
+        </div>
+
+        <div>
+            File: <input type="file">
+        </div>
+
+        <div>
+            Date: <input type="date">
+        </div>
+
+        <div>
+            Date_time: <input type="datetime">
+        </div>
+
+        <div>
+            datetime-local: <input type="datetime-local">
+        </div>
+
+        <div>
+            Email: <input type="email">
+        </div>
+
+        <div>
+            Month: <input type="month">
+        </div>
+
+        <div>
+            Number: <input type="number">
+        </div>
+
+        <div>
+            Password: <input type="password">
+        </div>
+        <div>
+            Radio: Male<input type="radio" name="mygendr">
+            Female <input type="radio" name="mygendr">
+            Other <input type="radio" name="mygendr">
+        </div>
+
+        <div>
+            Range: <input type="range">
+        </div>
+
+        <div>
+            Search: <input type="search">
+        </div>
+
+        <div>
+            Telephone: <input type="tel">
+        </div>
+
+        <div>
+            Time: <input type="time">
+        </div>
+
+        <div>
+            Url: <input type="url">
+        </div>
+
+        <div>
+            Week: <input type="week">
+        </div>
+
+        <div>
+            Type your address here:<textarea name="address" id="" cols="10" rows="10"></textarea>
+        </div>
+
+        <div>
+            Submit <input type="submit">
+        </div>
+
+        <div>
+            Reset: <input type="reset">
+        </div>
+        <hr>
+        <!-- Options & selected items -->
+        <p>Optios & selected items:</p>
+        <div>
+            <label for="car">Car:</label>
+            <select name="mycar" id="car">
+                <option value="Select" selected>Select</option>
+                <option value="BMW">BMW</option>
+                <option value="Jeguar">Jeguar</option>
+            </select>
+        </div>
+    </form>
+    <hr>
+
+    <!-- Inline & block elements in HTML -->
+    <h3>Inline & block elements in HTML:</h3>
+    <!-- A paragraph is a block elemnt -->
+    <p style="border: 1px solid rgba(0,0,0,1);">This is p block element</p>
+    <p style="border: 1px solid rgba(0,0,0,1);">This is another p block element</p>
+    <!-- A anchor tag & span tag is a inline element -->
+    <a href="#" style="border: 1px solid rgba(0,0,0,1);">Hyper text</a>
+    <span style="border: 1px solid rgba(0,0,0,1);">This is span </span> <span style="border: 1px solid rgba(0,0,0,1);">&
+        this is another span</span>
+    <hr>
+
+    <!-- Id's & classes in HTML -->
+    <h3>Id's & classes in HTML:</h3>
+    <!-- Id can be define one time for single element
+    A class can be define more times for different different elements.
+    Here (".") is use for Class & ("#") is use for Id -->
+    <div id="Main_box" class="skyB_bg black_border">
+        This is main box
+    </div>
+    <span class="skyB_bg">Span with same class</span>
+    <div class="skyB_bg class-2 class-3">This division has different classes</div>
+    <!--This will print 3 span with three different classes in Vs_code:
+    span.skyB_bg.class-2.class-3*3 -->
+    <hr>
+
+    <!-- HTML entities -->
+    <h3>HTML entities:</h3>
+    <div class="container">
+        <p>This is a paragraph</p>
+    </div>
+    <div class="container">
+        <p>This is another&nbsp;paragraph</p><!-- This will put the space & it's called as non breaking space-->
+        <p>Paragraph is written like this:&lt;/p&gt; </p>
+        <p>Pound is written like this:&pound;</p>
+        <p>Copyright is written like this:&copy;</p>
+        <p>Arrow is written like this:&rArr;</p>
+        <p>Empty character is written like this:&#10240;</p>
+    </div>
+    <hr>
+
+    <!-- Semantic tags in HTML -->
+    <h3>Semantic elements:</h3>
+    <details>Details:
+        <summary>
+            <p>I have kyes but no doors, I have space but no room, You can enter but can't leave, What I am?
+                A keyboard
+            </p>
+        </summary>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente, repellendus veritatis! Cumque nesciunt quas,
+        reiciendis quo eligendi tempore tenetur atque distinctio unde, quasi incidunt labore eos aliquam, pariatur
+        consectetur ipsam.
+    </details>
+</body>
+
+</html>
